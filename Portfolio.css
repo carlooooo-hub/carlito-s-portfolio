@@ -1,0 +1,161 @@
+/* ============ THEME COLORS (edit these to restyle everything) ============ */
+:root {
+  --bg: #eef0f5;
+  --surface: #ffffff;
+  --text: #19203a;
+  --muted: #5a6280;
+  --line: #d3d8e6;
+  --accent: #2f4bff;
+  --accent-text: #ffffff;
+  --tint: #dfe4ff;
+
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:root[data-theme="dark"] {
+  --bg: #12162b;
+  --surface: #1b2140;
+  --text: #eceffa;
+  --muted: #a3abc9;
+  --line: #2e3659;
+  --accent: #8fa0ff;
+  --accent-text: #12162b;
+  --tint: #252d57;
+}
+
+/* ============ BASE ============ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 1.05rem;
+}
+a { color: inherit; }
+ul { list-style: none; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; }
+h2 { font-size: 2rem; font-weight: 800; margin-bottom: 1.75rem; }
+h3 { font-size: 1.25rem; font-weight: 500; }
+
+main, .topbar, footer { max-width: 960px; margin-inline: auto; padding-inline: 1.25rem; }
+section { padding-block: 4.5rem; border-top: 1px solid var(--line); }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 52ch; }
+
+/* ============ TOP BAR ============ */
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding-block: 0.9rem;
+  max-width: none;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar > * { max-width: 960px; }
+.topbar { padding-inline: max(1.25rem, calc((100vw - 960px) / 2 + 1.25rem)); }
+.brand { font-family: var(--font-display); font-weight: 800; font-size: 1.4rem; text-decoration: none; }
+nav { display: flex; align-items: center; gap: 1.1rem; font-size: 0.95rem; }
+nav a { text-decoration: none; color: var(--muted); }
+nav a:hover { color: var(--text); }
+#theme-toggle {
+  font: inherit; font-size: 0.85rem; cursor: pointer;
+  background: var(--surface); color: var(--text);
+  border: 1px solid var(--line); border-radius: 999px; padding: 0.3rem 0.8rem;
+}
+#theme-toggle:hover { border-color: var(--accent); }
+
+/* ============ HERO ============ */
+.hero { border-top: none; padding-block: 6rem 5rem; }
+.hero h1 {
+  font-size: clamp(2.6rem, 8vw, 5.4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  max-width: 14ch;
+  margin-bottom: 1.5rem;
+}
+.nowrap { white-space: nowrap; }
+@media (max-width: 520px) { .nowrap { white-space: normal; } }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 500;
+  padding: 0.7rem 1.3rem; border-radius: 10px;
+  border: 1.5px solid var(--text);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+
+/* ============ ABOUT ============ */
+.about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; }
+.facts { display: grid; gap: 0.9rem; align-content: start; }
+.facts div { border-left: 3px solid var(--accent); padding-left: 0.9rem; }
+.facts dt { font-size: 0.85rem; color: var(--muted); }
+.facts dd { font-weight: 500; }
+@media (max-width: 720px) { .about-grid { grid-template-columns: 1fr; gap: 2rem; } }
+
+/* ============ PROJECTS ============ */
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+.chip {
+  font: inherit; font-size: 0.9rem; cursor: pointer;
+  background: transparent; color: var(--text);
+  border: 1.5px solid var(--line); border-radius: 999px; padding: 0.3rem 1rem;
+}
+.chip:hover { border-color: var(--accent); }
+.chip.active { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+
+.project {
+  display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
+  padding: 1.5rem; margin-bottom: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line); border-left: 5px solid var(--accent);
+  border-radius: 4px 14px 14px 4px;
+}
+.project[hidden] { display: none; }
+.project-main { max-width: 52ch; }
+.project h3 { margin-bottom: 0.35rem; }
+.project p { color: var(--muted); }
+.stack { margin-top: 0.6rem; font-size: 0.9rem; color: var(--accent); font-weight: 500; }
+.project-links { display: flex; gap: 1rem; align-items: flex-start; font-weight: 500; }
+.project-links a { text-underline-offset: 4px; }
+.project-links a:hover { color: var(--accent); }
+
+/* ============ SKILLS ============ */
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+.skills > div { background: var(--tint); padding: 1.25rem; border-radius: 12px; }
+.skills h3 { margin-bottom: 0.4rem; }
+.skills p { color: var(--muted); }
+
+/* ============ CONTACT ============ */
+.email {
+  display: inline-block; margin-top: 1.25rem;
+  font-family: var(--font-display); font-weight: 800;
+  font-size: clamp(1.6rem, 6vw, 3rem);
+  text-decoration-thickness: 3px; text-underline-offset: 8px;
+  word-break: break-all;
+}
+.email:hover { color: var(--accent); }
+.socials { display: flex; gap: 1.5rem; margin-top: 1.5rem; font-weight: 500; }
+.socials a:hover { color: var(--accent); }
+
+/* ============ FOOTER ============ */
+footer { padding-block: 2rem 3rem; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); }
+
+/* ============ ONE ENTRANCE ON PAGE LOAD ============ */
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1 { animation: rise 0.7s ease both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
+@media (max-width: 520px) {
+  nav { gap: 0.7rem; font-size: 0.85rem; }
+  .brand { font-size: 1.2rem; }
+}

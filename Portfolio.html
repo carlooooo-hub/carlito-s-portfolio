@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carl Louis Salundaga | Software Engineering Student</title>
+  <meta name="description" content="Portfolio of Ivory, a Software Engineering student at Aklan State University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Portfolio.css">
+  <script src="Portfolio.js" defer></script>
+</head>
+<body>
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar">
+    <a href="#top" class="brand">Carl Louis Salundaga</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" type="button" aria-label="Switch color theme">Theme</button>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <h1>I build software that <span class="nowrap">works in 10 tries.</span></h1>
+      <p class="lead">
+        I'm Carl Louis Salundaga, a Software Engineering student at Aklan State University - Kalibo Campus in the Philippines.
+        I like turning small and messy problems into big and messier problems.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about">
+      <h2>About</h2>
+      <div class="about-grid">
+        <p>
+          <!-- EDIT THIS: write 2-3 sentences about you. -->
+          I'm studying for a BSIT with a major in Software Engineering. I enjoy
+          building things end to end: planning the idea, writing the code, and
+          fixing what breaks. Right now I'm looking for internships and
+          collaborations where I can learn from a real team. Matcha lover, 
+          hates pax silica, jeolee enjoyer, save primo, dog and cat lover, 
+          while listening to Taylor swift, niki, clairo, laufey na 6'4 at 8 inches,
+          na gumagawa ng solution para sa period cramps habang nagbabasa ng books 
+          about women's rights at nag proprotest para sa pagtaas ng wage ng mga 
+          women na workers at ayaw sa corruption btw
+        </p>
+        <dl class="facts">
+          <div><dt>School</dt><dd>Aklan State University</dd></div>
+          <div><dt>Program</dt><dd>BSIT, Software Engineering</dd></div>
+          <div><dt>Based in</dt><dd> Nabas, Aklan, Philippines</dd></div>
+          <div><dt>Status</dt><dd>Open to internships</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="chip active" data-filter="all">All</button>
+        <button type="button" class="chip" data-filter="Java">Java</button>
+      </div>
+
+      <ul class="projects">
+        <!-- EDIT THIS: copy one <li> block per project.
+             data-type = web, app, or school (matches the filter buttons). -->
+        <li class="project" data-type="Java">
+          <div class="project-main">
+            <h3>Payroll</h3>
+            <p>Calculates a worker's payroll.</p>
+            <p class="stack">Java</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/carlooooo-hub/wadtygcnz56789/blob/main/SalundagaCarlLouispiroll.java" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </li>
+
+        <li class="project" data-type="Java">
+          <div class="project-main">
+            <h3>ArrayDemo</h3>
+            <p>A demo on how to use Java Arrays.</p>
+            <p class="stack">Java</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/carlooooo-hub/wadtygcnz56789/blob/main/SalundagaCarlLouisPogi.java" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </li>
+
+        <li class="project" data-type="Java">
+          <div class="project-main">
+            <h3>Grade Calculator</h3>
+            <p>Calculates grades based on user input.</p>
+            <p class="stack">Java</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/carlooooo-hub/wadtygcnz56789/blob/main/SalundagaCarlLouisPrac2.java" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Languages</h3>
+          <p>Jabaiscript, Bisaya, Hiligaynon, Java, HTML, CSS, Tagalog, Quality Time, Physical Touch, Words of Affirmation</p>
+        </div>
+        <div>
+          <h3>Tools</h3>
+          <p>Git, GitHub, VS Code, Vice Grip, Martilyo, Lagari, Grinder, Welding Machine, Barena, Impact wrench, Screwdriver </p>
+        </div>
+        <div>
+          <h3>Learning next</h3>
+          <p>Laufey, NIKI, Women's rights, How to solve period cramps, Matchalover btw,</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="lead">Gusto mo yung 10k mo gawin nating 10k ko? Contact me through my socials.</p>
+      <a class="email" href="mailto:salundagacarllouis5@email.com">salundagacarllouis5@email.com</a>
+      <ul class="socials">
+        <li><a href="https://github.com/carlooooo-hub" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.facebook.com/carllouis.salundaga" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Carl Louis Salundaga. Built with HTML, CSS, and a little JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
