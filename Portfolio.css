@@ -206,18 +206,15 @@ footer { padding-block: 2rem 3rem; color: var(--muted); font-size: 0.9rem; borde
 
 @media (max-width: 720px) {
   .hero-content {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-    }
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
 
-    .hero-image {
-        order: -1;
-        width: 200px;
-        height: 200px;
-        max-width: 200px;
-        justify-self: auto;
-    }
+  .hero-image {
+    max-width: 260px;
+    justify-self: start;
+  }
+}
 
     .hero-text {
         order: 1;
