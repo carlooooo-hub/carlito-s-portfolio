@@ -202,24 +202,26 @@ footer { padding-block: 2rem 3rem; color: var(--muted); font-size: 0.9rem; borde
   display: block;
 }
 
-/* Mobile layout */
 
+
+/* MOBILE LAYOUT */
 @media (max-width: 720px) {
-    .hero-content {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-    }
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
 
-    .hero-image {
-        order: -1;
-        width: 200px;
-        height: 200px;
-        max-width: 200px;
-        justify-self: auto;
-    }
+  .hero-image {
+    order: -1;
+    width: 200px;
+    height: 200px;
+    justify-self: auto;
+  }
 
-    .hero-text {
-        order: 1;
-    }
+  .hero-text {
+    order: 1;
+    width: 100%;
+  }
 }
